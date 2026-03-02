@@ -1,0 +1,46 @@
+// Read three numbers and output them from largest to smallest.
+// Three compare-and-swap steps: (a,b), (b,c), then (a,b) again.
+        INP
+        STA a
+        INP
+        STA b
+        INP
+        STA c
+        LDA a
+        SUB b
+        BRP abOk       // a >= b already
+        LDA a          // swap a and b through t
+        STA t
+        LDA b
+        STA a
+        LDA t
+        STA b
+abOk    LDA b
+        SUB c
+        BRP bcOk       // b >= c already
+        LDA b          // swap b and c
+        STA t
+        LDA c
+        STA b
+        LDA t
+        STA c
+bcOk    LDA a
+        SUB b
+        BRP done       // a >= b, all sorted
+        LDA a          // swap a and b one last time
+        STA t
+        LDA b
+        STA a
+        LDA t
+        STA b
+done    LDA a
+        OUT
+        LDA b
+        OUT
+        LDA c
+        OUT
+        HLT
+a       DAT
+b       DAT
+c       DAT
+t       DAT

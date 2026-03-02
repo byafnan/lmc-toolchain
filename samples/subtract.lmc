@@ -1,0 +1,12 @@
+// Read two numbers and output first - second.
+// A negative result shows as 1000 + result (for example -6 -> 994).
+        INP
+        STA first
+        INP
+        STA second
+        LDA first
+        SUB second
+        OUT
+        HLT
+first   DAT
+second  DAT

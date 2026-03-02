@@ -1,0 +1,24 @@
+// Read three numbers and output the largest.
+        INP
+        STA a
+        INP
+        STA b
+        INP
+        STA c
+        LDA a
+        SUB b
+        BRP keepA      ; a >= b, so a is the bigger one so far
+        LDA b
+        STA a          ; otherwise copy b into a
+keepA   LDA a
+        SUB c
+        BRP outA       ; a >= c, a is the largest
+        LDA c
+        OUT
+        HLT
+outA    LDA a
+        OUT
+        HLT
+a       DAT
+b       DAT
+c       DAT

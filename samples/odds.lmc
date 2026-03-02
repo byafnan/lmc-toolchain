@@ -1,0 +1,14 @@
+// Output the odd numbers 1, 3, 5, ..., 99. No input needed.
+        LDA one
+loop    OUT
+        ADD two
+        STA n
+        SUB limit      // n - 101
+        BRP done       // stop once n reaches 101
+        LDA n
+        BRA loop
+done    HLT
+one     DAT 1
+two     DAT 2
+limit   DAT 101
+n       DAT

@@ -1,0 +1,17 @@
+// Running sums of the odd numbers 1..39: outputs 1, 4, 9, ..., 400.
+// Each sum is a perfect square, because 1 + 3 + ... + (2k-1) = k*k.
+loop    LDA sum
+        ADD odd
+        STA sum
+        OUT
+        LDA odd
+        ADD two
+        STA odd
+        SUB limit      // odd - 41
+        BRP done       // stop after adding 39
+        BRA loop
+done    HLT
+sum     DAT 0
+odd     DAT 1
+two     DAT 2
+limit   DAT 41
