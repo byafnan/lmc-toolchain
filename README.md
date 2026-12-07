@@ -1,6 +1,6 @@
 # lmc-toolchain
 
-[![tests](https://github.com/afnanamirruddin/lmc-toolchain/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/lmc-toolchain/actions/workflows/tests.yml)
+[![tests](https://github.com/byafnan/lmc-toolchain/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/lmc-toolchain/actions/workflows/tests.yml)
 
 An assembler and emulator for the Little Man Computer (LMC), a teaching model of a CPU with 100 mailboxes and one accumulator.
 It turns `.lmc` source into mailbox codes, runs them, and can print every fetch-decode-execute cycle so you can follow the machine step by step.
